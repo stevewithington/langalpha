@@ -7,6 +7,6 @@
     "watch:css": "tailwindcss -i ./static/css/input.css -o ./static/css/output.css --watch"
   },
   "devDependencies": {
-    "tailwindcss": "^3.3.5"
+    "tailwindcss": "^4.3.3"
   }
 }
